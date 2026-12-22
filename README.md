@@ -1,1 +1,29 @@
 # grinch-games
+
+Интерактивные HTML5-игры для уроков китайского языка.
+
+Сайт на GitHub Pages публикуется из корня ветки `main`.
+
+## Игры
+
+### 打碎彩球
+
+- Папка: [`steal-tree/`](steal-tree/)
+- GitHub Pages: https://vetannau-debug.github.io/grinch-games/steal-tree/
+
+Пример встраивания в Genially (или на любую страницу) через `<iframe>`:
+
+```html
+<iframe
+  src="https://vetannau-debug.github.io/grinch-games/steal-tree/"
+  title="打碎彩球"
+  width="960"
+  height="540"
+  style="border:0; width:100%; max-width:960px; aspect-ratio:16/9;"
+  allow="autoplay; fullscreen"
+  allowfullscreen
+  loading="lazy">
+</iframe>
+```
+
+Корневая страница репозитория: https://vetannau-debug.github.io/grinch-games/
