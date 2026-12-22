@@ -6,6 +6,26 @@
 
 ## Игры
 
+### 格林奇的圣诞夜
+
+- Папка: [`street-quest/`](street-quest/)
+- GitHub Pages: https://vetannau-debug.github.io/grinch-games/street-quest/
+
+Пример встраивания в Genially (или на любую страницу) через `<iframe>`:
+
+```html
+<iframe
+  src="https://vetannau-debug.github.io/grinch-games/street-quest/"
+  title="格林奇的圣诞夜"
+  width="960"
+  height="540"
+  style="border:0; width:100%; max-width:960px; aspect-ratio:16/9;"
+  allow="autoplay; fullscreen"
+  allowfullscreen
+  loading="lazy">
+</iframe>
+```
+
 ### 打碎彩球
 
 - Папка: [`steal-tree/`](steal-tree/)
