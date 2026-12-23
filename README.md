@@ -106,4 +106,24 @@
 </iframe>
 ```
 
+### 心变大了
+
+- Папка: [`growing-heart/`](growing-heart/)
+- GitHub Pages: https://vetannau-debug.github.io/grinch-games/growing-heart/
+
+Пример встраивания в Genially (или на любую страницу) через `<iframe>`:
+
+```html
+<iframe
+  src="https://vetannau-debug.github.io/grinch-games/growing-heart/"
+  title="心变大了"
+  width="960"
+  height="540"
+  style="border:0; width:100%; max-width:960px; aspect-ratio:16/9;"
+  allow="autoplay; fullscreen"
+  allowfullscreen
+  loading="lazy">
+</iframe>
+```
+
 Корневая страница репозитория: https://vetannau-debug.github.io/grinch-games/
