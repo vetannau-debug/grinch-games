@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>小刺猬滚呀滚</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background: #1a2d54;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+  .stage {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(circle at center, #253d6e 0%, #152342 100%);
+  }
+  video {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+    background: #152342;
+    cursor: pointer;
+  }
+  .overlay-btn {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(15, 25, 48, 0.18);
+    cursor: pointer;
+    transition: opacity 0.25s ease;
+    border: none;
+    width: 100%;
+    height: 100%;
+  }
+  .overlay-btn.hidden {
+    opacity: 0;
+    pointer-events: none;
+  }
+  .pill {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 18px 34px;
+    border-radius: 999px;
+    background: linear-gradient(180deg, #fff8eb 0%, #f5dfb8 100%);
+    border: 4px solid #8a5628;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+    color: #5b3314;
+    font-size: clamp(20px, 3vw, 32px);
+    font-weight: 800;
+    transition: transform 0.15s ease;
+  }
+  .overlay-btn:hover .pill { transform: scale(1.06); }
+  .overlay-btn:active .pill { transform: scale(0.97); }
+  .tri {
+    width: 0;
+    height: 0;
+    border-style: solid;
+    border-width: 14px 0 14px 24px;
+    border-color: transparent transparent transparent #7c4418;
+    margin-left: 4px;
+  }
+</style>
+</head>
+<body>
+  <div class="stage">
+    <video id="vid" src="./hedgehog_roll.mp4" poster="./poster.jpg" playsinline preload="auto" controls></video>
+    <button id="overlay" class="overlay-btn" aria-label="播放">
+      <span class="pill"><span class="tri"></span><span id="label">播放</span></span>
+    </button>
+  </div>
+  <script>
+    const vid = document.getElementById('vid');
+    const overlay = document.getElementById('overlay');
+    const label = document.getElementById('label');
+
+    function startPlay() {
+      if (vid.ended) vid.currentTime = 0;
+      vid.play().catch(() => {});
+    }
+
+    overlay.addEventListener('click', startPlay);
+    vid.addEventListener('play', () => overlay.classList.add('hidden'));
+    vid.addEventListener('pause', () => {
+      if (!vid.ended && vid.currentTime > 0) {
+        label.textContent = '继续';
+        overlay.classList.remove('hidden');
+      }
+    });
+    vid.addEventListener('ended', () => {
+      label.textContent = '再看一次';
+      overlay.classList.remove('hidden');
+    });
+  </script>
+</body>
+</html>
