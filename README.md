@@ -66,4 +66,24 @@
 </iframe>
 ```
 
+### 剪断绳子
+
+- Папка: [`cut-rope/`](cut-rope/)
+- GitHub Pages: https://vetannau-debug.github.io/grinch-games/cut-rope/
+
+Пример встраивания в Genially (или на любую страницу) через `<iframe>`:
+
+```html
+<iframe
+  src="https://vetannau-debug.github.io/grinch-games/cut-rope/"
+  title="剪断绳子"
+  width="960"
+  height="540"
+  style="border:0; width:100%; max-width:960px; aspect-ratio:16/9;"
+  allow="autoplay; fullscreen"
+  allowfullscreen
+  loading="lazy">
+</iframe>
+```
+
 Корневая страница репозитория: https://vetannau-debug.github.io/grinch-games/
