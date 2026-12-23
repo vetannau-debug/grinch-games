@@ -166,4 +166,24 @@
 </iframe>
 ```
 
+### 猜猜我是谁？ · Кто в сугробе?
+
+- Папка: [`snowdrift/`](snowdrift/)
+- GitHub Pages: https://vetannau-debug.github.io/grinch-games/snowdrift/
+
+Пример встраивания в Genially (или на любую страницу) через `<iframe>`:
+
+```html
+<iframe
+  src="https://vetannau-debug.github.io/grinch-games/snowdrift/"
+  title="猜猜我是谁？"
+  width="960"
+  height="540"
+  style="border:0; width:100%; max-width:960px; aspect-ratio:16/9;"
+  allow="autoplay; fullscreen"
+  allowfullscreen
+  loading="lazy">
+</iframe>
+```
+
 Корневая страница репозитория: https://vetannau-debug.github.io/grinch-games/
