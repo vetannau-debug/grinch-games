@@ -186,4 +186,24 @@
 </iframe>
 ```
 
+### 找一找 · Найди пару
+
+- Папка: [`find-pair/`](find-pair/)
+- GitHub Pages: https://vetannau-debug.github.io/grinch-games/find-pair/
+
+Пример встраивания в Genially (или на любую страницу) через `<iframe>`:
+
+```html
+<iframe
+  src="https://vetannau-debug.github.io/grinch-games/find-pair/"
+  title="找一找 · Найди пару"
+  width="960"
+  height="540"
+  style="border:0; width:100%; max-width:960px; aspect-ratio:16/9;"
+  allow="autoplay; fullscreen"
+  allowfullscreen
+  loading="lazy">
+</iframe>
+```
+
 Корневая страница репозитория: https://vetannau-debug.github.io/grinch-games/
