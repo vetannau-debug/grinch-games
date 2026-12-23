@@ -86,4 +86,24 @@
 </iframe>
 ```
 
+### 融化冰心
+
+- Папка: [`melting-heart/`](melting-heart/)
+- GitHub Pages: https://vetannau-debug.github.io/grinch-games/melting-heart/
+
+Пример встраивания в Genially (или на любую страницу) через `<iframe>`:
+
+```html
+<iframe
+  src="https://vetannau-debug.github.io/grinch-games/melting-heart/"
+  title="融化冰心"
+  width="960"
+  height="540"
+  style="border:0; width:100%; max-width:960px; aspect-ratio:16/9;"
+  allow="autoplay; fullscreen"
+  allowfullscreen
+  loading="lazy">
+</iframe>
+```
+
 Корневая страница репозитория: https://vetannau-debug.github.io/grinch-games/
